@@ -20,6 +20,7 @@ step 4- select the utilities pack you downloaded and click "open"
 
 step 5- Wait for download to finish and press play. 
 
+
  **-tips/info-**
 
 -when intially booting the pack you will see some things aren't able to be run, just ignore that and proceed to the main menu
