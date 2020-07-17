@@ -21,6 +21,7 @@ step 4- select the utilities pack you downloaded and click "open"
 step 5- Wait for download to finish and press play. 
 
 
+
  **-tips/info-**
 
 -when intially booting the pack you will see some things aren't able to be run, just ignore that and proceed to the main menu
@@ -30,6 +31,7 @@ step 5- Wait for download to finish and press play.
 -press f7 to see a block overlay (configurable in the title screen) showing where monsters can spawn due to low light-
 
 MOD LIST(14);
+
 Batty's Coordinates PLUS! Mod for Forge	- BatHeart
 
 Better Title Screen - Girafi
