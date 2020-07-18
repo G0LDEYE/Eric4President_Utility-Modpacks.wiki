@@ -40,10 +40,6 @@ Crafting Tweaks	- BlayTheNinth
 
 Ding - ohaiiChun
 
-FastFurnace - Shadows_of_Fire
-
-FastWorkbench - Shadows_of_Fire
-
 JEITweaker - Jaredlll08	
 
 Just Enough Items - mezz	
