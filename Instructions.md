@@ -11,7 +11,7 @@ step 2- open twitch, go to mods and select minecraft. make sure it shows it as i
 step 3- go to this pc > curse > minecraft > instances
 ![](https://imgur.com/chzEEpQ)
 
-step 4- extract the modpack file and move it to here
+step 4- extract the modpack file to there
 
 step 5- go back to mods and minecraft, you should see the modpack instance there. press play and enjoy
 
