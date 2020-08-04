@@ -1,6 +1,6 @@
 **How to install**
 
-(make sure you have the zip file installed from [here](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks))
+(make sure you have the zip file installed from [here](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/Utility_Mods_1.16.zip))
 
 -extra tips/info below instructions-
 
