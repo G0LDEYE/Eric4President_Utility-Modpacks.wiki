@@ -18,9 +18,13 @@ step 5- go back to mods and minecraft, you should see the modpack instance there
  **-tips/info-**
 
 -when intially booting the pack you will see some things aren't able to be run, just ignore that and proceed to the main menu
+
 -make sure to run through the settings to make sure they are configured to your liking
+
 -It is reccomended to mess around with the "batty's" mod controls found in the control settings, as there is plenty of personalization there.
+
 -you are now able to see shulker boxes and maps from in your inventory when hovering your mouse over them-
+
 -press f7 to see a block overlay (configurable in the title screen) showing where monsters can spawn due to low light-
 
 MOD LIST(14);
