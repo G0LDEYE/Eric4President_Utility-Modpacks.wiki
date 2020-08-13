@@ -1,6 +1,6 @@
 **How to install**
 
-(make sure you have the zip file installed from [here](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/Utility_Mods_1.16.zip))
+(make sure you have the zip file installed from [here](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/Working_Modpack_1.16.1.zip))
 
 -extra tips/info below instructions-
 
@@ -8,10 +8,7 @@ step 1- download the twitch launcher/Twitch desktop app [HERE](https://desktop.t
 
 step 2- open twitch, go to mods and select minecraft. make sure it shows it as installed
 
-step 3- go to this pc > curse > minecraft > instances
-![](https://imgur.com/chzEEpQ)
-
-step 4- extract the modpack file to there
+step 3- extract the zipped folder to the "instances" folder on twitch, directory should look something like this ![](https://imgur.com/chzEEpQ)
 
 step 5- go back to mods and minecraft, you should see the modpack instance there. press play and enjoy
 
