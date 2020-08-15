@@ -1,4 +1,4 @@
-**How to install**
+![](https://imgur.com/Ja5ueVP)**How to install**
 
 (make sure you have the zip file installed from [here](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/Working_Modpack_1.16.1.zip))
 
