@@ -8,9 +8,10 @@ step 1- download the twitch launcher/Twitch desktop app [HERE](https://desktop.t
 
 step 2- open twitch, go to mods and select minecraft. make sure it shows it as installed
 
-step 3- extract the zipped folder to the "instances" folder on twitch, directory should look something like this
+step 3- extract the zipped folder to the "instances" folder on twitch, directory should look something like ![this](https://imgur.com/6HKUXhT)
 
-![this](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FYES_Network&psig=AOvVaw3SpuhC9BWmOo0JVdGz6pAD&ust=1597594033473000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJDTpdnLnesCFQAAAAAdAAAAABAD)
+
+
 step 4- go back to mods and minecraft, you should see the modpack instance there. press play and enjoy
 
  **-tips/info-**
