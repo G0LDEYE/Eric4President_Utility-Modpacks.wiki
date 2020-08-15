@@ -8,7 +8,7 @@ step 1- download the twitch launcher/Twitch desktop app [HERE](https://desktop.t
 
 step 2- open twitch, go to mods and select minecraft. make sure it shows it as installed
 
-step 3- extract the zipped folder to the "instances" folder on twitch, directory should look something like ![this](https://imgur.com/6HKUXhT)
+step 3- extract the zipped folder to the "instances" folder on twitch, directory should look something like ![this](https://ibb.co/ZSzsRm0)
 
 
 
