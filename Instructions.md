@@ -1,6 +1,6 @@
 ![](https://imgur.com/Ja5ueVP)**How to install**
 
-(make sure you have the zip file installed from [here](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/Working_Modpack_1.16.1.zip))
+(make sure you have the zip file installed from [here](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/Utility_mods_1.16.2.zip))
 
 -extra tips/info below instructions-
 
@@ -26,7 +26,7 @@ step 4- go back to mods and minecraft, you should see the modpack instance there
 
 -press f7 to see a block overlay (configurable in the title screen) showing where monsters can spawn due to low light-
 
-MOD LIST(14);
+MOD LIST(13);
 
 Batty's Coordinates PLUS! Mod for Forge	- BatHeart
 
@@ -35,8 +35,6 @@ Better Title Screen - Girafi
 Crafting Tweaks	- BlayTheNinth
 
 Ding - ohaiiChun
-
-JEITweaker - Jaredlll08	
 
 Just Enough Items - mezz	
 
