@@ -20,13 +20,14 @@ open twitch, go to mods and select minecraft. make sure it shows it as installed
 
 
 step 3- extract
- right click the modpack file you downloaded, press "extract all", then click "browse" to the "instances" folder on twitch, its directory(location) should be something like
+ right click the modpack file you downloaded, press "extract all", then click "browse" to the "instances" folder on twitch, its directory(location) should be something like this
 
 ![this](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/directry.PNG)
 
- or
+ or this
 
 ![this](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/Screenshot%202020-10-31%20105015.png)
+
 
 
 
@@ -37,6 +38,8 @@ open twitch again, go back to mods and minecraft, you should see the modpack ins
 
 
 step 5- vivecraft install
+  - run the vivecraft program you downloaded
+  - 
 
  **-tips/info-**
 
