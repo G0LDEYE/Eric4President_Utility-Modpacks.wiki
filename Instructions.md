@@ -6,9 +6,11 @@
 
 step 1- download the twitch launcher/Twitch desktop app [HERE](https://desktop.twitchsvc.net/installer/windows/TwitchSetup.exe?context=[usher-149858619])
 
-step 2- open twitch, go to mods and select minecraft. make sure it shows it as installed
+step 2- Twitch Minecraft Check
+open twitch, go to mods and select minecraft. make sure it shows it as installed
 
-step 3- right click the modpack file you downloaded, press "extract all", then click "browse" to the "instances" folder on twitch, its directory(location) should be something like
+step 3- extract
+ right click the modpack file you downloaded, press "extract all", then click "browse" to the "instances" folder on twitch, its directory(location) should be something like
 
 ![this](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/directry.PNG)
 
@@ -18,7 +20,10 @@ step 3- right click the modpack file you downloaded, press "extract all", then c
 
 
 
-step 4- **IGNORE THIS STEP IF YOU WANT TO HAVE VIVECRAFT VR OR NONVR SUPPORT** go back to mods and minecraft, you should see the modpack instance there. press play and enjoy
+step 4- play
+ **IGNORE THIS STEP IF YOU WANT TO HAVE VIVECRAFT VR OR NONVR SUPPORT** go back to mods and minecraft, you should see the modpack instance there. press play and enjoy
+
+step 5- vivecraft install
 
  **-tips/info-**
 
