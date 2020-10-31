@@ -8,7 +8,7 @@ step 1- download the twitch launcher/Twitch desktop app [HERE](https://desktop.t
 
 step 2- open twitch, go to mods and select minecraft. make sure it shows it as installed
 
-step 3- extract the zipped folder to the "instances" folder on twitch, directory should look something like ![this](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/directry.PNG)
+step 3- right click the modpack file you downloaded, press "extract all", then click "browse" to the "instances" folder on twitch, its directory(location) should be something like ![this](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/directry.PNG)
 
  or
 
