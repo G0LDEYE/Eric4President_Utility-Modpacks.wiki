@@ -14,8 +14,10 @@ download the vivecraft **NONVR** client [here](https://github.com/jrbudda/Vivecr
 
 or the **VR** client [here](https://github.com/jrbudda/Vivecraft_116/releases/download/1.16.3v5/vivecraft-1.16.3-jrbudda-5-1-installer.exe)
 
+
 step 2- Twitch Minecraft Check
 open twitch, go to mods and select minecraft. make sure it shows it as installed
+
 
 step 3- extract
  right click the modpack file you downloaded, press "extract all", then click "browse" to the "instances" folder on twitch, its directory(location) should be something like
@@ -29,7 +31,10 @@ step 3- extract
 
 
 step 4- play
- **IGNORE THIS STEP IF YOU WANT TO HAVE VIVECRAFT VR OR NONVR SUPPORT** go back to mods and minecraft, you should see the modpack instance there. press play and enjoy
+ **IGNORE THIS STEP IF YOU WANT TO HAVE VIVECRAFT VR OR NONVR SUPPORT**
+
+open twitch again, go back to mods and minecraft, you should see the modpack instance there. press play and enjoy
+
 
 step 5- vivecraft install
 
