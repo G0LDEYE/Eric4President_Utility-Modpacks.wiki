@@ -1,6 +1,6 @@
 ![](https://imgur.com/Ja5ueVP)**How to install**
 
-(make sure you have the zip file installed from [here](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/Utility_mods_1.16.2.zip))
+(make sure you have the zip file installed from [here](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/raw/master/Util-Mods-1.16.3.zip))
 
 -extra tips/info below instructions-
 
@@ -8,7 +8,7 @@ step 1- download the twitch launcher/Twitch desktop app [HERE](https://desktop.t
 
 step 2- open twitch, go to mods and select minecraft. make sure it shows it as installed
 
-step 3- extract the zipped folder to the "instances" folder on twitch, directory should look something like ![this](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/directry.PNG)
+step 3- extract the zipped folder to the "instances" folder on twitch, directory should look something like ![this](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/directry.PNG) or ![this](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/Screenshot%202020-10-31%20105015.png)
 
 
 
