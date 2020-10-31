@@ -41,7 +41,19 @@ step 5- vivecraft install
   - run the vivecraft program you downloaded
 
   ![](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/Screenshot%202020-10-31%20124806.png)
-  - use this picture as reference to configure your 
+  - use this picture as reference to configure your window
+    1. check all the boxes shown as checked
+
+    2. have the custom profile name set to whatever you want the name to be
+
+    3. click the three dots beside the "modpack directory" blank, and navigate to the modpack file you put on twitch before
+
+    4. you should see a "installed successfully" window like shown below
+![](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/Screenshot%202020-10-31%20140722.png)
+
+    5. there should now be the modpack as a new vivecraft instance in the normal minecraft launcher.
+
+---------------------------------------------------------------------------------------------------------------------------------------
  **-tips/info-**
 
 -when intially booting the pack you will see some things aren't able to be run, just ignore that and proceed to the main menu
