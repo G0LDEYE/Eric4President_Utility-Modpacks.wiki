@@ -1,10 +1,13 @@
-![](https://imgur.com/Ja5ueVP)**How to install**
+**How to install**
 
-(make sure you have the zip file installed from [here](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/raw/master/Util-Mods-1.16.3.zip))
 
 -extra tips/info below instructions-
 
-step 1- download the twitch launcher/Twitch desktop app [HERE](https://desktop.twitchsvc.net/installer/windows/TwitchSetup.exe?context=[usher-149858619])
+step 1- downloads
+download the twitch launcher/Twitch desktop app [HERE](https://desktop.twitchsvc.net/installer/windows/TwitchSetup.exe?context=[usher-149858619])
+download the modpack zip from [here](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/raw/master/Util-Mods-1.16.3.zip))
+(optional) download the vivecraft **NONVR** client [here](https://github.com/jrbudda/Vivecraft_116/releases/download/1.16.3v5/vivecraft-1.16.3-jrbudda-NONVR-5-1-installer.exe)
+or the **VR** client [here](https://github.com/jrbudda/Vivecraft_116/releases/download/1.16.3v5/vivecraft-1.16.3-jrbudda-5-1-installer.exe)
 
 step 2- Twitch Minecraft Check
 open twitch, go to mods and select minecraft. make sure it shows it as installed
