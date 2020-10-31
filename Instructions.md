@@ -6,7 +6,7 @@
 step 1- downloads
 download the twitch launcher/Twitch desktop app [HERE](https://desktop.twitchsvc.net/installer/windows/TwitchSetup.exe?context=[usher-149858619])
 
-download the modpack zip from [here](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/raw/master/Util-Mods-1.16.3.zip))
+download the modpack zip from [here](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/Util-Mods-1.16.3.zip)
 
 (optional)
 
