@@ -39,8 +39,9 @@ open twitch again, go back to mods and minecraft, you should see the modpack ins
 
 step 5- vivecraft install
   - run the vivecraft program you downloaded
-  - 
 
+  ![](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/Screenshot%202020-10-31%20124806.png)
+  - use this picture as reference to configure your 
  **-tips/info-**
 
 -when intially booting the pack you will see some things aren't able to be run, just ignore that and proceed to the main menu
@@ -51,28 +52,5 @@ step 5- vivecraft install
 
 -you are now able to see shulker boxes and maps from in your inventory when hovering your mouse over them-
 
--press f7 to see a block overlay (configurable in the title screen) showing where monsters can spawn due to low light-
+-press f7 to see a light-value overlay (configurable in the title screen) showing where monsters can spawn due to low light-
 
-MOD LIST(13);
-
-Batty's Coordinates PLUS! Mod for Forge	- BatHeart
-
-Better Title Screen - Girafi
-
-Crafting Tweaks	- BlayTheNinth
-
-Ding - ohaiiChun
-
-Just Enough Items - mezz	
-
-Light Overlay - shedaniel
-
-Map Tooltip - VendoAU
-
-OptiForge - ZekerZhayard
-
-RandomPatches - TheRandomLabs
-
-Shulker Tooltip - ZephaniahNoah		
-
-WorldEdit - sk89q	
