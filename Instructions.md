@@ -18,7 +18,7 @@ step 3- right click the modpack file you downloaded, press "extract all", then c
 
 
 
-step 4- go back to mods and minecraft, you should see the modpack instance there. press play and enjoy
+step 4- **IGNORE THIS STEP IF YOU WANT TO HAVE VIVECRAFT VR OR NONVR SUPPORT** go back to mods and minecraft, you should see the modpack instance there. press play and enjoy
 
  **-tips/info-**
 
