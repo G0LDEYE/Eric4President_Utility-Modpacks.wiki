@@ -51,7 +51,7 @@ step 5- vivecraft install
     4. keep pressing ok/continue until you see a "installed successfully" window like shown below
 ![](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/Screenshot%202020-10-31%20140722.png)
 
-    5. there should now be the modpack as a new vivecraft instance in the normal minecraft launcher.
+    5. there should now be the modpack as a new vivecraft instance using the name you gave it in the normal minecraft launcher.
 
 ---------------------------------------------------------------------------------------------------------------------------------------
  **-tips/info-**
