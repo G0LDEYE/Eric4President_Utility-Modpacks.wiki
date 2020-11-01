@@ -24,7 +24,7 @@ step 3- extract
 
 ![this](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/directry.PNG)
 
- or this
+ or this (your pc user name there, not mine)
 
 ![this](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/Screenshot%202020-10-31%20105015.png)
 
