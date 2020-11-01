@@ -6,7 +6,7 @@
 step 1- downloads
 download the twitch launcher/Twitch desktop app [HERE](https://desktop.twitchsvc.net/installer/windows/TwitchSetup.exe?context=[usher-149858619])
 
-download the modpack zip from [here](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/Util-Mods-1.16.3.zip)
+download the modpack zip from [here](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/raw/master/working%20modpack%202%201.16.3.zip)
 
 (optional)
 
@@ -40,7 +40,7 @@ open twitch again, go back to mods and minecraft, you should see the modpack ins
 step 5- vivecraft install
   - run the vivecraft program you downloaded
 
-  ![](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/Screenshot%202020-10-31%20124806.png)
+  ![](https://github.com/G0LDEYE/Eric4President_Utility-Modpacks/blob/master/Screenshot%202020-11-01%20122141.png)
   - use this picture as reference to configure your window
     1. check all the boxes shown as checked
 
