@@ -10,7 +10,7 @@ download the modpack zip from [here](https://github.com/G0LDEYE/Eric4President_U
 
 (optional)
 
-download the vivecraft **NONVR** client [here](https://github.com/jrbudda/Vivecraft_116/releases/download/1.16.3v5/vivecraft-1.16.3-jrbudda-NONVR-5-1-installer.exe)
+download the vivecraft **NONVR** client [here](https://github.com/jrbudda/Vivecraft_116/releases/download/1.16.3v5/vivecraft-1.16.3-jrbudda-NONVR-5-2-installer.exe)
 
 or the **VR** client [here](https://github.com/jrbudda/Vivecraft_116/releases/download/1.16.3v5/vivecraft-1.16.3-jrbudda-5-1-installer.exe)
 
